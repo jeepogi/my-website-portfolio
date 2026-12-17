@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJ Barraca — Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/profile.png">
+</head>
+<body>
+
+    <!-- Galaxy Background -->
+    <div id="galaxy-bg">
+        <div id="stars"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+        <div class="shooting-star star-1"></div>
+        <div class="shooting-star star-2"></div>
+        <div class="shooting-star star-3"></div>
+        <div class="shooting-star star-4"></div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-logo">AJ Barraca</div>
+        <div class="loader-text">Loading Experience</div>
+        <div class="loader-percentage" id="loader-percent">0%</div>
+        <div class="loader-bar-bg">
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Centered Navigation Bar -->
+    <nav>
+        <ul class="nav-links">
+            <div class="nav-indicator"></div>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#certificate">Certificate</a></li>
+            <li><a href="#journal">Journal</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li class="nav-divider" aria-hidden="true">|</li>
+            <li>
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark and light mode" title="Switch Theme">
+                    <!-- Sun Icon (shown in dark mode) -->
+                    <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <!-- Moon Icon (shown in light mode) -->
+                    <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero / Home Section -->
+    <section id="home">
+        <div class="hero-content reveal-left">
+            <div class="status-badge">
+                <span class="pulse-dot"></span>
+                Available for Projects
+            </div>
+
+            <h1><span id="typewriter" class="text-gradient"></span><span class="cursor">|</span></h1>
+        
+            <p class="hero-desc">
+                Welcome to my portfolio! Here, you can explore who I am, the skills I've built, and the real-world lessons I gained from our educational tour. Take a look around—see how I learn, grow, and turn classroom knowledge into practical work. 
+            </p>
+        </div>
+        
+        <!-- 3D ID Card Container (Bigger, Flippable, No Lanyard/Lace) -->
+        <div class="hero-image-container reveal-right">
+            <div class="lanyard-3d-wrapper" id="draggable-container">
+                <div class="id-card-container" id="draggable-id">
+                    <div class="id-card-flipper" id="id-card-flipper">
+                        
+                        <!-- FRONT FACE -->
+                        <div class="id-card id-card-front">
+                            <!-- Top Header (Logo + School Name) -->
+                            <div class="id-top-header">
+                                <img src="images/hcdc-logo.png" alt="HCDC Logo" class="hcdc-logo-img">
+                                <div class="id-school-header">
+                                    <h2>HOLY CROSS<br>OF DAVAO<br>COLLEGE, Inc.</h2>
+                                    <p>Sta. Ana Avenue, Davao City<br>Tel. No. 221-9071 to 79</p>
+                                </div>
+                            </div>
+
+                            <!-- Red Details Area -->
+                            <div class="id-red-section">
+                                <div class="id-photo-box">
+                                    <img src="images/profile.jpg" class="id-photo" alt="Profile Image">
+                                </div>
+                                <div class="id-name-box">
+                                    <h3>BARRACA</h3>
+                                    <h3>AJ</h3>
+                                    <h3>CEPE</h3>
+                                    <p class="id-dob">04/26/2006</p>
+                                </div>
+                            </div>
+
+                            <!-- Course Bar -->
+                            <div class="id-bsit-bar">
+                                <h4>Bachelor of Science in Information Technology</h4>
+                            </div>
+
+                            <!-- School Background Image Area -->
+                            <div class="id-school-bg" style="background-image: url('images/hcdc-building.jpg');"></div>
+
+                            <!-- Barcode Area -->
+                            <div class="id-barcode-area">
+                                <div class="barcode-lines"></div>
+                                <p class="barcode-number">59840356</p>
+                            </div>
+                        </div>
+
+                        <!-- BACK FACE -->
+                        <div class="id-card id-card-back">
+                            <div class="id-back-stripe"></div>
+                            <div class="id-back-content">
+                                <div class="id-back-header">
+                                    <img src="images/hcdc-logo.png" alt="HCDC Logo" class="id-back-logo">
+                                    <span>STUDENT IDENTIFICATION</span>
+                                </div>
+
+                                <div class="id-back-box">
+                                    <p class="id-back-label">In case of emergency, please contact:</p>
+                                    <p class="id-back-value">Jo-ann Barraca</p>
+                                    <p class="id-back-sub">+63 0951-089-5454</p>
+                                </div>
+
+                                <div class="id-back-box">
+                                    <p class="id-back-label">Address</p>
+                                    <p class="id-back-sub">Mambago-B, IGACOS, Philippines</p>
+                                </div>
+
+                                <div class="id-signature-area">
+                                    <div class="signature-stack">
+                                        <img src="images/signature.png" alt="AJ C. Barraca Signature" class="id-signature-img">
+                                        <span class="printed-name">AJ C. BARRACA</span>
+                                    </div>
+                                    <p class="id-back-label">Signature Over Printed Name</p>
+                                </div>
+
+                                <p class="id-back-note">
+                                    This ID is non-transferable and remains the property of Holy Cross of Davao College, Inc. If found, please return to the Office of Student Affairs.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <div class="section-header reveal">
+            <span class="section-subtitle">Get to know me</span>
+            <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-layout">
+            <div class="about-image-wrapper reveal-left">
+                <img src="images/oosge.jpeg" alt="AJ C. Barraca" class="about-image-placeholder">
+            </div>
+
+            <div class="about-details reveal-right">
+                <div class="personal-details-header">
+                    <h3>Personal Details</h3>
+                </div>
+
+                <div class="personal-details-grid">
+                    <div class="detail-item">
+                        <span>NAME</span>
+                        <p>AJ C. Barraca</p>
+                    </div>
+                    <div class="detail-item">
+                        <span>PLACE OF BIRTH</span>
+                        <p>Apokon, Tagum City</p>
+                    </div>
+                    <div class="detail-item">
+                        <span>PHONE</span>
+                        <p>+63 0915-186-7194</p>
+                    </div>
+                    <div class="detail-item">
+                        <span>EMAIL</span>
+                        <p>aj.barraca@hcdc.edu.ph</p>
+                    </div>
+                    <div class="detail-item full-width">
+                        <span>EDUCATION</span>
+                        <p>Holy Cross of Davao College</p>
+                    </div>
+                </div>
+
+                <div class="find-me-section">
+                    <h3>Find Me</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/barracaaj_/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@barracaaj_" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="TikTok">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/barracaaj/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Section (Spotify Vibes) -->
+    <section id="certificate">
+        <div class="section-header reveal">
+            <span class="section-subtitle">Achievements</span>
+            <h2 class="section-title">Certificates</h2>
+        </div>
+
+        <div class="spotify-cert-card reveal delay-1">
+            <!-- Top Row: Album Art + Track Info -->
+            <div class="spotify-cert-top">
+                <div class="spotify-cover-wrap marquee-card certificate-card"
+                     data-title="Certificate of Completion — Educational Tour in Davao"
+                     data-images="images/certificate.jpg">
+                    <img src="images/certificate.jpg"
+                         onerror="this.src='https://via.placeholder.com/400x300/121212/1DB954?text=Certificate'"
+                         alt="Certificate of Completion - AJ C. Barraca">
+                    <div class="spotify-cover-overlay">
+                        <span class="spotify-view-pill">Click to View Full</span>
+                    </div>
+                </div>
+
+                <div class="spotify-cert-info">
+                    <div class="spotify-badge">
+                        <span class="spotify-dot"></span>
+                        VERIFIED ACHIEVEMENT
+                    </div>
+                    <h3 class="spotify-title">Certificate of Completion</h3>
+                    <p class="spotify-artist">AJ C. Barraca • World of Adventures Travel and Tours</p>
+                    <p class="spotify-meta">Educational Tour in Davao • November 24, 2026 • Davao City, Philippines</p>
+
+                    <!-- Playback Progress Bar -->
+                    <div class="spotify-progress-container">
+                        <div class="spotify-progress-bar">
+                            <div class="spotify-progress-fill"></div>
+                            <div class="spotify-progress-thumb"></div>
+                        </div>
+                        <div class="spotify-time">
+                            <span>Nov 24</span>
+                            <span>100% Completed</span>
+                        </div>
+                    </div>
+
+                    <!-- Player Controls -->
+                    <div class="spotify-controls">
+                        <button class="spotify-icon-btn" aria-label="Shuffle" title="Shuffle">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg>
+                        </button>
+                        <button class="spotify-icon-btn" aria-label="Previous" title="Previous">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5" stroke="currentColor" stroke-width="2"></line></svg>
+                        </button>
+                        <button class="spotify-play-btn certificate-card"
+                                data-title="Certificate of Completion — Educational Tour in Davao"
+                                data-images="images/certificate.jpg"
+                                aria-label="Open Certificate"
+                                title="Open Full Certificate">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+                        </button>
+                        <button class="spotify-icon-btn" aria-label="Next" title="Next">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19" stroke="currentColor" stroke-width="2"></line></svg>
+                        </button>
+                        <button class="spotify-icon-btn active-heart" aria-label="Liked" title="Saved">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tracklist (Companies Visited) -->
+            <div class="spotify-tracklist">
+                <div class="spotify-track-header">
+                    <span>#</span>
+                    <span>Companies &amp; Offices Visited</span>
+                    <span>Location</span>
+                </div>
+                <div class="spotify-track-row">
+                    <span class="track-num">01</span>
+                    <span class="track-name">ActiveSystems Software Inc.</span>
+                    <span class="track-loc">Poblacion District, Davao City</span>
+                </div>
+                <div class="spotify-track-row">
+                    <span class="track-num">02</span>
+                    <span class="track-name">Public Safety and Security Office</span>
+                    <span class="track-loc">Matina, Davao City</span>
+                </div>
+                <div class="spotify-track-row">
+                    <span class="track-num">03</span>
+                    <span class="track-name">City Disaster Risk Reduction &amp; Management Office</span>
+                    <span class="track-loc">New Matina, Davao City</span>
+                </div>
+                <div class="spotify-track-row">
+                    <span class="track-num">04</span>
+                    <span class="track-name">Jairosoft Inc.</span>
+                    <span class="track-loc">Buhangin, Davao City</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journal Section (Train Slider - Left to Right) -->
+    <section id="journal">
+        <div class="section-header reveal">
+            <span class="section-subtitle">My Thoughts</span>
+            <h2 class="section-title">Journal</h2>
+        </div>
+        
+        <div class="train-slider-container reveal delay-1">
+            <div class="train-track track-ltr">
+                <!-- Set 1 -->
+                <div class="train-group">
+                    
+                    <div class="marquee-card journal-card" 
+                         data-title="ActiveSystem Software Inc." 
+                         data-image="images/activesystem1.jpg"
+                         data-content="Our visit to ActiveSystems Software, Inc. helped us understand how a software company works and handles different projects for its clients. We learned how the company develops websites and builds good relationships with different businesses. One of their Full-Stack Developers also shared useful advice about preparing for a career in the IT industry. We were encouraged to strengthen our programming fundamentals, especially Object-Oriented Programming (OOP), learn both frontend and backend development, and understand different design patterns. We also learned that AI should be used as a helpful tool rather than a replacement for our own skills. Lastly, the speaker emphasized the importance of communication skills and knowing how to present our abilities when applying for future opportunities.">
+                        <img src="images/activesystem1.jpg" onerror="this.src='https://via.placeholder.com/400x300/1e293b/ffffff?text=ActiveSystem+Journal'" alt="Journal 1">
+                        <h3>ActiveSystem Software Inc.</h3>
+                    </div>
+
+                    <div class="marquee-card journal-card" 
+                         data-title="Jairosoft JIT" 
+                         data-image="images/jairosoft1.jpg"
+                         data-content="Our visit to Jairosoft, Inc. helped us understand how a technology company operates and prepares its employees for the IT industry. We learned that the company has a skilled Agile team consisting of certified architects, project managers, full-stack developers, and software testers who work together on different projects. They also introduced us to Bubble, a no-code development platform that allows users to create applications without writing traditional code. We also discovered that they offer TESDA-related training opportunities and accept interns who want to gain experience in the technology field. Aside from work, the company values employee well-being by providing mental health breaks and organizing sports activities, such as pickleball every Tuesday and Thursday. Overall, the visit was a meaningful experience because the employees were approachable and shared helpful advice on how we can improve our skills and become better IT professionals in the future.">
+                        <img src="images/jairosoft1.jpg" onerror="this.src='https://via.placeholder.com/400x300/1e293b/ffffff?text=Jairosoft+Journal'" alt="Journal 2">
+                        <h3>Jairosoft JIT</h3>
+                    </div>
+
+                    <div class="marquee-card journal-card" 
+                         data-title="Central 911" 
+                         data-image="images/central911_1.jpg"
+                         data-content="Our visit to the Davao City Central Communication and Emergency Response Center, also known as Central 911, helped us understand how emergency services operate in protecting the community. We learned that they provide different services, including medical assistance, search and rescue operations, fire auxiliary services, and K-9 assistance for the residents of Davao City. We also learned that Central 911 was established on September 27, 2002, through a partnership between Davao Light and Power Company and the City Government of Davao to help address increasing crime incidents in the city. One interesting thing we discovered is that their operations run 24 hours a day to ensure that people can receive emergency assistance whenever needed. Their personnel follow a schedule that includes 48 hours of rest, but they may still be called to duty during major emergencies such as floods, fires, and other serious incidents. Overall, the visit taught us the importance of teamwork, quick response, proper communication, and dedication in providing emergency services and keeping the community safe.">
+                        <img src="images/central911_1.jpg" onerror="this.src='https://via.placeholder.com/400x300/1e293b/ffffff?text=Central+911+Journal'" alt="Journal 3">
+                        <h3>Central 911</h3>
+                    </div>
+
+                    <div class="marquee-card journal-card" 
+                         data-title="Public Safety & Security Office" 
+                         data-image="images/psso1.jpg"
+                         data-content="Our visit to the Public Safety and Security Office gave us a better understanding of how Davao City maintains peace, order, and safety in the community. We were introduced to some of the city's rules, policies, and safety programs that help protect its residents. We also learned how the office uses modern technology, such as monitoring systems and CCTV cameras, to observe different areas of the city in real time. These tools help authorities monitor public places, respond to emergencies, and identify possible safety concerns. The visit showed us how important proper coordination, technology, and public cooperation are in maintaining a safe and organized community. It also helped us appreciate the role of the office in protecting the people and ensuring public safety. ">
+                        <img src="images/psso1.jpg" onerror="this.src='https://via.placeholder.com/400x300/1e293b/ffffff?text=PSSO+Journal'" alt="Journal 4">
+                        <h3>Public Safety & Security Office</h3>
+                    </div>
+                </div>
+                <!-- Set 2 (Duplicate for seamless loop) -->
+                <div class="train-group" aria-hidden="true">
+                    <div class="marquee-card journal-card" 
+                         data-title="ActiveSystem Software Inc." 
+                         data-image="images/activesystem1.jpg"
+                         data-content="Our visit to ActiveSystems Software, Inc. helped us understand how a software company works and handles different projects for its clients. We learned how the company develops websites and builds good relationships with different businesses. One of their Full-Stack Developers also shared useful advice about preparing for a career in the IT industry. We were encouraged to strengthen our programming fundamentals, especially Object-Oriented Programming (OOP), learn both frontend and backend development, and understand different design patterns. We also learned that AI should be used as a helpful tool rather than a replacement for our own skills. Lastly, the speaker emphasized the importance of communication skills and knowing how to present our abilities when applying for future opportunities.">
+                        <img src="images/activesystem1.jpg" onerror="this.src='https://via.placeholder.com/400x300/1e293b/ffffff?text=ActiveSystem+Journal'" alt="Journal 1">
+                        <h3>ActiveSystem Software Inc.</h3>
+                    </div>
+
+                    <div class="marquee-card journal-card" 
+                         data-title="Jairosoft JIT" 
+                         data-image="images/jairosoft1.jpg"
+                         data-content="Our visit to Jairosoft, Inc. helped us understand how a technology company operates and prepares its employees for the IT industry. We learned that the company has a skilled Agile team consisting of certified architects, project managers, full-stack developers, and software testers who work together on different projects. They also introduced us to Bubble, a no-code development platform that allows users to create applications without writing traditional code. We also discovered that they offer TESDA-related training opportunities and accept interns who want to gain experience in the technology field. Aside from work, the company values employee well-being by providing mental health breaks and organizing sports activities, such as pickleball every Tuesday and Thursday. Overall, the visit was a meaningful experience because the employees were approachable and shared helpful advice on how we can improve our skills and become better IT professionals in the future.">
+                        <img src="images/jairosoft1.jpg" onerror="this.src='https://via.placeholder.com/400x300/1e293b/ffffff?text=Jairosoft+Journal'" alt="Journal 2">
+                        <h3>Jairosoft JIT</h3>
+                    </div>
+
+                    <div class="marquee-card journal-card" 
+                         data-title="Central 911" 
+                         data-image="images/central911_1.jpg"
+                         data-content="Our visit to the Davao City Central Communication and Emergency Response Center, also known as Central 911, helped us understand how emergency services operate in protecting the community. We learned that they provide different services, including medical assistance, search and rescue operations, fire auxiliary services, and K-9 assistance for the residents of Davao City. We also learned that Central 911 was established on September 27, 2002, through a partnership between Davao Light and Power Company and the City Government of Davao to help address increasing crime incidents in the city. One interesting thing we discovered is that their operations run 24 hours a day to ensure that people can receive emergency assistance whenever needed. Their personnel follow a schedule that includes 48 hours of rest, but they may still be called to duty during major emergencies such as floods, fires, and other serious incidents. Overall, the visit taught us the importance of teamwork, quick response, proper communication, and dedication in providing emergency services and keeping the community safe.">
+                        <img src="images/central911_1.jpg" onerror="this.src='https://via.placeholder.com/400x300/1e293b/ffffff?text=Central+911+Journal'" alt="Journal 3">
+                        <h3>Central 911</h3>
+                    </div>
+
+                    <div class="marquee-card journal-card" 
+                         data-title="Public Safety & Security Office" 
+                         data-image="images/psso1.jpg"
+                         data-content="Our visit to the Public Safety and Security Office gave us a better understanding of how Davao City maintains peace, order, and safety in the community. We were introduced to some of the city's rules, policies, and safety programs that help protect its residents. We also learned how the office uses modern technology, such as monitoring systems and CCTV cameras, to observe different areas of the city in real time. These tools help authorities monitor public places, respond to emergencies, and identify possible safety concerns. The visit showed us how important proper coordination, technology, and public cooperation are in maintaining a safe and organized community. It also helped us appreciate the role of the office in protecting the people and ensuring public safety. ">
+                        <img src="images/psso1.jpg" onerror="this.src='https://via.placeholder.com/400x300/1e293b/ffffff?text=PSSO+Journal'" alt="Journal 4">
+                        <h3>Public Safety & Security Office</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section (Train Slider - Right to Left) -->
+    <section id="gallery">
+        <div class="section-header reveal">
+            <span class="section-subtitle">Educational Tour</span>
+            <h2 class="section-title">Destination Gallery</h2>
+        </div>
+        
+        <div class="train-slider-container reveal delay-1">
+            <div class="train-track track-rtl">
+                <!-- Set 1 -->
+                <div class="train-group">
+                    
+                    <div class="marquee-card gallery-card" data-title="ActiveSystem Software Inc." data-images="images/activesystem1.jpg,images/activesystem2.jpg,images/activesystem3.jpg,images/activesystem4.jpg,images/activesystem5.jpg">
+                        <img src="images/activesystem1.jpg" onerror="this.src='https://via.placeholder.com/400x300/0f172a/38bdf8?text=ActiveSystem'" alt="ActiveSystem Software Inc.">
+                        <h3>ActiveSystem Software Inc.</h3>
+                    </div>
+
+                    <div class="marquee-card gallery-card" data-title="Buffet 101" data-images="images/buffet1.jpg,images/buffet2.jpg,images/buffet3.jpg,images/buffet4.jpg,images/buffet5.jpg">
+                        <img src="images/buffet1.jpg" onerror="this.src='https://via.placeholder.com/400x300/0f172a/38bdf8?text=Buffet+101'" alt="Buffet 101">
+                        <h3>Buffet 101</h3>
+                    </div>
+
+                    <div class="marquee-card gallery-card" data-title="Jairosoft JIT" data-images="images/jairosoft1.jpg,images/jairosoft2.jpg,images/jairosoft3.jpg,images/jairosoft4.jpg,images/jairosoft5.jpg,images/jairosoft6.jpg,images/jairosoft7.jpg">
+                        <img src="images/jairosoft1.jpg" onerror="this.src='https://via.placeholder.com/400x300/0f172a/38bdf8?text=Jairosoft+JIT'" alt="Jairosoft JIT">
+                        <h3>Jairosoft JIT</h3>
+                    </div>
+
+                    <div class="marquee-card gallery-card" data-title="Central 911" data-images="images/central911_1.jpg,images/central911_2.jpg,images/central911_3.jpg,images/central911_4.jpg,images/central911_5.jpg,images/central911_6.jpg,images/central911_7.jpg">
+                        <img src="images/central911_1.jpg" onerror="this.src='https://via.placeholder.com/400x300/0f172a/38bdf8?text=Central+911'" alt="Central 911">
+                        <h3>Central 911</h3>
+                    </div>
+
+                    <div class="marquee-card gallery-card" data-title="Public Safety & Security Office" data-images="images/psso1.jpg,images/psso2.jpg,images/psso3.jpg">
+                        <img src="images/psso1.jpg" onerror="this.src='https://via.placeholder.com/400x300/0f172a/38bdf8?text=Public+Safety'" alt="Public Safety and Security Office">
+                        <h3>Public Safety & Security Office</h3>
+                    </div>
+
+                </div>
+
+                <!-- Set 2 (Duplicate for seamless loop) -->
+                <div class="train-group" aria-hidden="true">
+                    <div class="marquee-card gallery-card" data-title="ActiveSystem Software Inc." data-images="images/activesystem1.jpg,images/activesystem2.jpg,images/activesystem3.jpg,images/activesystem4.jpg,images/activesystem5.jpg">
+                        <img src="images/activesystem1.jpg" onerror="this.src='https://via.placeholder.com/400x300/0f172a/38bdf8?text=ActiveSystem'" alt="ActiveSystem Software Inc.">
+                        <h3>ActiveSystem Software Inc.</h3>
+                    </div>
+
+                    <div class="marquee-card gallery-card" data-title="Buffet 101" data-images="images/buffet1.jpg,images/buffet2.jpg,images/buffet3.jpg,images/buffet4.jpg,images/buffet5.jpg">
+                        <img src="images/buffet1.jpg" onerror="this.src='https://via.placeholder.com/400x300/0f172a/38bdf8?text=Buffet+101'" alt="Buffet 101">
+                        <h3>Buffet 101</h3>
+                    </div>
+
+                    <div class="marquee-card gallery-card" data-title="Jairosoft JIT" data-images="images/jairosoft1.jpg,images/jairosoft2.jpg,images/jairosoft3.jpg,images/jairosoft4.jpg,images/jairosoft5.jpg,images/jairosoft6.jpg,images/jairosoft7.jpg">
+                        <img src="images/jairosoft1.jpg" onerror="this.src='https://via.placeholder.com/400x300/0f172a/38bdf8?text=Jairosoft+JIT'" alt="Jairosoft JIT">
+                        <h3>Jairosoft JIT</h3>
+                    </div>
+
+                    <div class="marquee-card gallery-card" data-title="Central 911" data-images="images/central911_1.jpg,images/central911_2.jpg,images/central911_3.jpg,images/central911_4.jpg,images/central911_5.jpg,images/central911_6.jpg,images/central911_7.jpg">
+                        <img src="images/central911_1.jpg" onerror="this.src='https://via.placeholder.com/400x300/0f172a/38bdf8?text=Central+911'" alt="Central 911">
+                        <h3>Central 911</h3>
+                    </div>
+
+                    <div class="marquee-card gallery-card" data-title="Public Safety & Security Office" data-images="images/psso1.jpg,images/psso2.jpg,images/psso3.jpg">
+                        <img src="images/psso1.jpg" onerror="this.src='https://via.placeholder.com/400x300/0f172a/38bdf8?text=Public+Safety'" alt="Public Safety and Security Office">
+                        <h3>Public Safety & Security Office</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>@2026 AJ Barraca — All right reserved.</p>
+    </footer>
+
+    <!-- Regular Image Modal (For Gallery & Certificate) -->
+    <div id="image-modal" class="lightbox">
+        <span class="close-lightbox" id="modal-close">&times;</span>
+        <div class="modal-content">
+            <h2 id="modal-title">Destination Title</h2>
+            <div class="modal-image-wrapper">
+                <img id="modal-img" src="" alt="Popup Image">
+                <button class="modal-btn prev" id="modal-prev">&#10094;</button>
+                <button class="modal-btn next" id="modal-next">&#10095;</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- NEW Article Modal (For Journal) -->
+    <div id="article-modal" class="lightbox">
+        <span class="close-lightbox" id="article-modal-close">&times;</span>
+        <div class="article-modal-content">
+            <h2 id="article-modal-title">Journal Title</h2>
+            <div class="article-layout">
+                <div class="article-image-col">
+                    <img id="article-modal-img" src="" alt="Journal Image">
+                </div>
+                <div class="article-text-col">
+                    <p id="article-modal-text"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
