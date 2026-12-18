@@ -1155,7 +1155,39 @@ section {
 }
 
 @media (max-width: 768px) {
-    .nav-links { display: none; }
+    nav {
+        top: 12px;
+        padding: 0 10px;
+    }
+
+    .nav-links {
+        display: flex;
+        max-width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 4px;
+        gap: 0;
+        scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links a {
+        font-size: 0.72rem;
+        padding: 6px 10px;
+    }
+
+    .nav-divider {
+        padding: 0 3px;
+        font-size: 0.8rem;
+    }
+
+    .theme-toggle-btn {
+        padding: 6px 8px;
+    }
+
     .personal-details-grid { grid-template-columns: 1fr; }
     .personal-details-grid .detail-item.full-width { grid-column: span 1; }
     .spotify-cert-card {
